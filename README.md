@@ -1,12 +1,18 @@
 <h1 align="center">Hii <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Shreyansh Raut </h1>
  
 ### 
-  
-<h3 align="center">Java Full-Stack Developer | Eager to Build, Contribute, and Grow in Real Projects</h3>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=900&lines=Software+Engineer+%7C+6+Months+Full-Stack+Production+Experience;Java+%7C+React+%7C+.NET+Core+%7C+REST+APIs+%7C+SQL&color=A855F7&background=00000000" alt="Typing SVG" />
+</h3>
+<!-- A8C2BC -->
+  <!-- <h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=900&lines=Software+Engineer;6+Months+Full-Stack+Production+Experience;Java+%7C+React+%7C+.NET+Core+%7C+SQL&color=FF4D4D" alt="Typing SVG" />
+</h3> -->
+<!-- <h3 align="center">Software Engineer | Full-Stack Developer | 6 Months Production Experience</h3> -->
  
 ###
  
-<p align="left">Skilled in developing scalable backend systems and modern, responsive UIs using Java, Spring Boot, React, and SQL. I focus on writing secure, efficient, and maintainable code while continuously sharpening my engineering mindset. Driven by problem-solving and clean architecture, I aim to build reliable, user-centric software that creates real impact.</p>
+<p align="left">Software Engineer with 6 months of full-stack production experience building responsive React UIs, secure Java/Spring Boot and .NET Core REST APIs, and SQL-backed systems. Delivered 70+ production UI screens with 99.9% API reliability for a live Hospital Management System. Focused on clean architecture, deep debugging, and end-to-end ownership.</p>
 
 
 
@@ -38,8 +44,6 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="fastapi logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=bootstrap" height="40" alt="bootstrap logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
@@ -52,29 +56,29 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
   <img width="12" />
-  <!-- <img src="https://skillicons.dev/icons?i=threejs" height="40" alt="threejs logo"  /> -->
-  <!-- <img width="12" /> -->
-  <!-- <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" /> -->
   <img src="https://skillicons.dev/icons?i=eclipse" height="40" alt="eclipseide logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=webstorm" height="40" alt="webstorm logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=latex" height="40" alt="latex logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=vite" height="40" alt="vite logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kafka" height="40" alt="apachekafka logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/npm/CB3837" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/apachetomcat/F8DC75" height="40" alt="tomcat logo"  />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" height="40" alt="dotnet core" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="40" alt="sql server" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" height="40" alt="jpa" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=postman&logoColor=white" height="40" alt="rest apis" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="40" alt="jwt auth" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" height="40" alt="swagger" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="40" alt="ms excel" />
 </div>
 
 ###
@@ -100,13 +104,15 @@
 <div>
   <h3 align="left">*_* Let's Connect </h3>
 
-
 <div align="center">
-  <a href="https://www.linkedin.com/in/shreyanshraut/" target="_blank">
+  <a href="https://www.linkedin.com/in/shreyanshraut10/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=plastic" height="80" alt="linkedin logo"  />
   </a>
   <a href="mailto:shreyanshraut1003@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=plastic" height="80" alt="gmail logo"  />
+  </a>
+  <a href="https://animated-naiad-52ccb4.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=netlify&label=&color=00C7B7&logoColor=white&labelColor=&style=plastic" height="80" alt="portfolio logo"  />
   </a>
 </div>
 
@@ -115,7 +121,6 @@
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
 </div>
-
 
 
 ###
